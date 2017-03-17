@@ -7,8 +7,7 @@ Extension >= 1.0 < 2.* | Extension >= 2.*
 
 Incompatible versions will result in errors building your project. Read further for more information.
 
-# I need help
-Sure.
+# Troubleshooting
 
 ## Building my project fails
 If building your project fails with a message pointing you here, indicating some incompatibility, and if ...
@@ -21,6 +20,14 @@ If building your project fails with a message pointing you here, indicating some
     * You created the project manually, and forgot adding the required `<StarcounterCompatiblity>` property.
 
 TBD: Advice.
+
+## I can't find version 2.x of the extension on the Visual Studio marketplace
+TBD.
+
+## How do I migrate a project from 2.[1-3] => 2.4 (or vice versa)
+Compare differences between how to create a project without the templates:
+
+TBD.
 
 # Relation to branches
 The code base for each extension version lives in separate branches:
