@@ -18,7 +18,7 @@ If building your project fails with a message pointing you here, indicating some
 
 * **...you have Starcounter 2.4 (or higher) installed**:
     * You probably created your project using 1.x of the extension, **or**
-    * You created the project manually, and forgot adding the required `<StarcounterCompatiblity>` property.
+    * You created the project manually, and forgot adding the required `<StarcounterVersionCompatibility>` property.
     * You can easily adapt. Compare section **Create a Starcounter application using standard templates** in [2.4](https://docs.starcounter.io/guides/working-with-starcounter/working-in-visual-studio/#create-a-starcounter-application-using-standard-templates/) to [2.3](https://docs.starcounter.io/v/RC/guides/working-with-starcounter/working-in-visual-studio/) and adjust your project accordingly.
 
 ## I can't find version 2.x of the extension on the Visual Studio marketplace
