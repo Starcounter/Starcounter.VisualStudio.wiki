@@ -27,7 +27,7 @@ That is because the Visual Studio marketplace only support a single version of a
 When installing 2.4 (or higher), the extension package is part of the distribution. You can either get it from there, or fetch it from a NuGet package, [here](https://www.nuget.org/packages/Starcounter.VisualStudio/2.0.1). To install it:
 
 1. First make sure you have uninstalled version 1.x of the extension (in Visual Studio: `Tools | Extensions and Updates`).
-2. Double-click `Starcounter.VS.vsix` and the extension installer will guide you.
+2. Double-click `Starcounter.VS.vsix` in the Starcounter installation directory and the extension installer will guide you.
 
 ## How do I migrate a project from 2.[1-3] => 2.4 (or vice versa)
 Compare differences between how to create a project without the templates in [2.4](https://docs.starcounter.io/guides/working-with-starcounter/working-in-visual-studio/#create-a-starcounter-application-using-standard-templates/) to [2.3](https://docs.starcounter.io/v/RC/guides/working-with-starcounter/working-in-visual-studio/) and adjust your project accordingly.
