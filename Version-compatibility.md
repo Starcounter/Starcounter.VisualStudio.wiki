@@ -24,7 +24,7 @@ If building your project fails with a message pointing you here, indicating some
 ## I can't find version 2.x of the extension on the Visual Studio marketplace
 That is because the Visual Studio marketplace only support a single version of any extension. The 1.x version the extension is targeting our stable releases, i.e. 2.2 and 2.3, hence that is the one we choose to expose.
 
-When installing 2.4 (or higher), the extension package is part of the distribution. You can either get it from there, or fetch it from a NuGet package, [here](https://www.nuget.org/packages/Starcounter.VisualStudio/2.0.0-RC1). To install it:
+When installing 2.4 (or higher), the extension package is part of the distribution. You can either get it from there, or fetch it from a NuGet package, [here](https://www.nuget.org/packages/Starcounter.VisualStudio/2.0.1). To install it:
 
 1. First make sure you have uninstalled version 1.x of the extension (in Visual Studio: `Tools | Extensions and Updates`).
 2. Double-click `Starcounter.VS.vsix` and the extension installer will guide you.
