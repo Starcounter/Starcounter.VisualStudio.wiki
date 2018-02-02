@@ -30,7 +30,7 @@ When installing 2.4 (or higher), the extension package is part of the distributi
 2. Double-click `Starcounter.VS.vsix` in the Starcounter installation directory and the extension installer will guide you.
 
 ## How do I migrate a project from 2.[1-3] => 2.4 (or vice versa)
-Compare differences between how to create a project without the templates in [2.4](https://docs.starcounter.io/guides/working-with-starcounter/working-in-visual-studio/#create-a-starcounter-application-using-standard-templates/) to [2.3](https://docs.starcounter.io/v/RC/guides/working-with-starcounter/working-in-visual-studio/) and adjust your project accordingly.
+Compare differences between how to create a project without the templates in [2.4](https://docs.starcounter.io/guides/working-with-starcounter/working-in-visual-studio/#create-a-starcounter-application-using-standard-templates/) to [2.3](https://docs.starcounter.io/v/2.3.1/guides/working-with-starcounter/working-in-visual-studio) and adjust your project accordingly.
 
 # Relation to branches
 The code base for each extension version lives in separate branches:
