@@ -1,3 +1,5 @@
+## This document is no longer applicable to Starcounter.VisualStudio 3.0.0. To read more about the recent changes, please refere to the [Announcement](https://starcounter.io/starcounter-visualstudio-3-0-0-now-available-vs-marketplace/).
+
 # General
 It's important to use a version of the Visual Studio extension that is compatible with the installed version of Starcounter. Here's the compatibility chart:
 
